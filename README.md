@@ -1,0 +1,2 @@
+# gladi
+AI events organiser
